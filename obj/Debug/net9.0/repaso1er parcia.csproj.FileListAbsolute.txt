@@ -1,0 +1,29 @@
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\appsettings.json
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\repaso1er parcia.staticwebassets.endpoints.json
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\repaso1er parcia.exe
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\repaso1er parcia.deps.json
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\repaso1er parcia.runtimeconfig.json
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\repaso1er parcia.dll
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\repaso1er parcia.pdb
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1er parcia.csproj.AssemblyReference.cache
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1er parcia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1er parcia.AssemblyInfoInputs.cache
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1er parcia.AssemblyInfo.cs
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1er parcia.csproj.CoreCompileInputs.cache
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1er parcia.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1er parcia.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\scopedcss\bundle\repaso1er parcia.styles.css
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1e.76EE979B.Up2Date
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1er parcia.dll
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\refint\repaso1er parcia.dll
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1er parcia.pdb
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\repaso1er parcia.genruntimeconfig.cache
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\obj\Debug\net9.0\ref\repaso1er parcia.dll
+C:\Users\Daniel\Documents\Materias Facultad\3° AÑO\2° CUATRIMESTRE\Taller de Lenguajes II\repaso1er parcia\bin\Debug\net9.0\nombreArchivo.json
